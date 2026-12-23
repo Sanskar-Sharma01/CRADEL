@@ -54,4 +54,4 @@ The latest branch APK is also available from the [Android Actions workflow](http
 
 Have a reproducible task or device issue? Open an issue with your device, Android version and redacted logs. Never include screenshots of private data, API keys or full audit logs without reviewing them.
 
-**License:** [Apache 2.0](PhoneAgent/LICENSE).
+**License:** [Apache 2.0](PhoneAgent/LICENSE). 
